@@ -346,6 +346,7 @@ dialog::backdrop { background:#11213ee6; }
   .cover-layout { gap:40px; padding-block:36px 58px; }
   .disciplines { font-size:12px; justify-content:center; gap:10px 14px; }
   .introduction { margin-top:40px; }
+  main:not(.portfolio) > #cover .introduction { position:relative; left:8px; }
   .positioning { font-size:clamp(23px,6.4vw,30px); }
   .growth { font-size:31px; margin-left:24%; }
   .cover-layout h1 { font-size:clamp(64px,17.4vw,100px); }
