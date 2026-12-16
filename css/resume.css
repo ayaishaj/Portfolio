@@ -82,3 +82,15 @@ h4 { color: var(--text); font-size: 15px; margin: 22px 0 4px; font-weight: 600; 
   .entry-date { margin: 0 0 12px; }
   .resume-section { margin-bottom: 54px; }
 }
+
+/* Resume language control: all added styling is scoped to this control. */
+.resume-heading { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 20px; margin-bottom:20px; }
+.resume-heading .eyebrow { margin:0; }
+.resume-language-switch { display:flex; align-items:center; gap:3px; flex-shrink:0; }
+.resume-language-switch[hidden] { display:none; }
+.resume-language-switch button { appearance:none; border:0; border-bottom:1px solid transparent; background:transparent; color:var(--muted); font:inherit; font-size:12px; font-weight:600; letter-spacing:.08em; padding:8px 9px; min-height:40px; cursor:pointer; }
+.resume-language-switch button[aria-pressed="true"] { color:var(--accent); border-bottom-color:currentColor; }
+.resume-language-switch button:hover { color:var(--text); }
+.resume-language-switch button:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+.resume-language-switch span { color:var(--muted); font-size:12px; }
+.resume-language-status { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
