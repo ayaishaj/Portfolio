@@ -35,16 +35,12 @@
   const identityElements = Object.fromEntries(['eyebrow', 'positioning', 'intro', 'location'].map(key => [key, layout.querySelector('.identity .' + key)]));
   const nav = [...layout.querySelectorAll('.section-nav .nav-link')];
   const navContainer = layout.querySelector('.section-nav');
-  const visualLink = layout.querySelector('.contact-links a[href="../cv/"]');
-  const footerLink = layout.querySelector('.resume-footer a');
   const status = document.querySelector('.resume-language-status');
   const english = {
     sections: Object.fromEntries(sectionElements.map(element => [element.id, element.innerHTML])),
     identity: Object.fromEntries(Object.entries(identityElements).map(([key, element]) => [key, element.innerHTML])),
     nav: nav.map(element => element.textContent),
-    navLabel: navContainer.getAttribute('aria-label'),
-    visualLink: visualLink.textContent,
-    footerLink: footerLink.textContent
+    navLabel: navContainer.getAttribute('aria-label')
   };
   let current = 'en';
   const selectLanguage = language => {
@@ -61,8 +57,6 @@
     });
     nav.forEach((element, index) => { element.textContent = content.nav[index]; });
     navContainer.setAttribute('aria-label', language === 'de' ? 'Abschnitte des Lebenslaufs' : english.navLabel);
-    visualLink.textContent = language === 'de' ? 'Visueller Lebenslauf ↗' : english.visualLink;
-    footerLink.textContent = language === 'de' ? 'Visuellen Lebenslauf ansehen ↗' : english.footerLink;
     layout.lang = language;
     switcher.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.resumeLanguage === language)));
     status.lang = language;

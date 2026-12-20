@@ -27,7 +27,7 @@ html { scroll-padding-top:calc(var(--header-height) + 24px); }
 .primary-link { display:inline-flex; min-height:46px; box-sizing:border-box; align-items:center; justify-content:center; padding:11px 22px; border-radius:4px; background:#315a9f; color:#fff; font:600 15px/1.5 Arial,sans-serif; text-decoration:none; }
 .primary-link:hover { background:#234a86; color:#fff; }
 .home-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
-.home-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; padding-block:56px 72px; }
+.home-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px; padding-block:56px 72px; }
 .home-links a { display:block; padding:24px 0; border-top:1px solid #b6c7de; text-decoration:none; }
 .home-links h2 { font-size:28px; margin:0 0 12px; }
 .home-links p { font-size:16px; color:#43536a; }
